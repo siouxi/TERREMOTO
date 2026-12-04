@@ -1,0 +1,6 @@
+obspy>=1.4
+seisbench>=0.7
+torch>=2.0
+numpy
+pandas
+h5py
